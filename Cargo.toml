@@ -127,7 +127,7 @@ object_store = { version = "=0.14.2", default-features = false, features = ["aws
 axum = { version = "=0.8.9", features = ["ws"] }
 tempfile = "=3.27.0"
 trash = { version = "=5.2.9", default-features = false, features = ["coinit_apartmentthreaded"] }
-zip = { version = "=8.6.0", default-features = false, features = ["deflate-flate2"] }
+zip = { version = "=9.0.5", default-features = false, features = ["deflate-flate2"] }
 
 tracing = "=0.1.44"
 # `serde` matches what the tauri plugins already enable in the desktop graph,
