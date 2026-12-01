@@ -7386,7 +7386,7 @@ dependencies = [
  "url",
  "uuid",
  "windows-sys 0.61.2",
- "zip 8.6.0",
+ "zip 9.0.5",
 ]
 
 [[package]]
@@ -7585,7 +7585,7 @@ dependencies = [
  "unicode-general-category",
  "url",
  "uuid",
- "zip 8.6.0",
+ "zip 9.0.5",
 ]
 
 [[package]]
@@ -7651,7 +7651,7 @@ dependencies = [
  "windows-sys 0.61.2",
  "winreg 0.56.0",
  "xattr",
- "zip 8.6.0",
+ "zip 9.0.5",
 ]
 
 [[package]]
@@ -9656,14 +9656,15 @@ dependencies = [
 
 [[package]]
 name = "zip"
-version = "8.6.0"
+version = "9.0.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2d04a6b5381502aa6087c94c669499eb1602eb9c5e8198e534de571f7154809b"
+checksum = "6e04976da629d3b04204ba8105b396a193af8ad2583b2c79bfb3ab8af580a11e"
 dependencies = [
  "crc32fast",
  "flate2",
  "indexmap 2.14.0",
  "memchr",
+ "nix 0.31.3",
  "typed-path",
 ]
 
